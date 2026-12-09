@@ -1,0 +1,15 @@
+{
+  "build": "fzer-60e97e",
+  "stack": [
+    "ruby",
+    "bash",
+    "csharp"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 768,
+  "rev": "4ck9-4278"
+}
